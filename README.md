@@ -1,5 +1,12 @@
 # Procuder
 
+Consumer 1 (mesmo do módulo 3)
+https://github.com/servicos-spring/modulo3/
+
+Consumer 2
+https://github.com/servicos-spring/modulo4.2
+
+
 ## config
 
 KafkaTopicConfig → responsável por configurar os tópicos utilizados pelo produtor, garantindo que eles sejam criados com as partições e replicações desejadas quando a aplicação inicia.
