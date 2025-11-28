@@ -20,3 +20,5 @@ Person → classe que representa o modelo de dados enviado pelo produtor.
 
 EventProducer → classe responsável por publicar eventos no Kafka.
 Ela recebe o objeto Person, transforma em mensagem e envia para o tópico configurado.
+
+<img width="1899" height="1015" alt="image" src="https://github.com/user-attachments/assets/f4ff6342-7a4d-437e-b6d5-26484615bacf" />
